@@ -1,0 +1,4 @@
+interface:
+  display_name: "chunqiu"
+  short_description: "Spring-Autumn terse prompt wrapper."
+  default_prompt: "Use $chunqiu to rewrite this prompt tersely, then execute it."
