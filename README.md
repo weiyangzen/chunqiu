@@ -35,3 +35,7 @@ Use $chunqiu. 帮我研究这个项目，列出结论、风险、改法。
 行事：
 ...
 ```
+
+## License
+
+**MIT + No Claude (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Excludes Anthropic, PBC, Claude, Claude Code, and associated crawlers/proxies.
